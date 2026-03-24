@@ -1,0 +1,11 @@
+# Deploy on Netlify (free tier): connect GitHub/GitLab → New site from Git → this repo.
+# https://docs.netlify.com/build/frameworks/framework-setup-guides/nextjs/overview/
+
+[build]
+  command = "npm run build"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
+
+[build.environment]
+  NODE_VERSION = "20"

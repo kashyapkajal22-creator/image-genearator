@@ -1,0 +1,15 @@
+# Optional: deploy on Render (free tier) instead of Netlify.
+# https://render.com/docs/deploy-nextjs-node
+# In the Render dashboard: New → Web Service → connect repo, or use Blueprint from this file.
+
+services:
+  - type: web
+    name: image-lottie-app
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: "20.18.0"
+      # Add POLLINATIONS_API_KEY in the Render dashboard (Environment).
